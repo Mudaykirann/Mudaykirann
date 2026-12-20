@@ -66,14 +66,6 @@ I work across backend application development and full-stack projects, with Java
       <img src="https://skillicons.dev/icons?i=aws,vercel,netlify" height="38" alt="AWS and Vercel" />
     </td>
   </tr>
-    <tr>
-    <td><strong>API Engineering</strong></td>
-    <td>
-      REST APIs · CRUD Operations · DTO Architecture · JWT Authentication
-      <br />
-      API Validation · Global Exception Handling · Pagination & Sorting
-    </td>
-  </tr>
 </table>
 
 ## Featured Projects
@@ -82,7 +74,7 @@ I work across backend application development and full-stack projects, with Java
 
 Spring Boot services for product catalog, inventory, and order processing sit behind an API Gateway, with Eureka discovery and centralized configuration. Services use REST and Eureka-aware OpenFeign clients; each domain service has its own PostgreSQL database with JPA and Flyway. Order and inventory reservation flows include idempotency handling for retries across service boundaries, with OpenTelemetry tracing.
 
-`Java` `Spring Boot` `Spring Cloud` `OpenFeign` `PostgreSQL` `Flyway` `OpenTelemetry`
+`Java` `Spring Boot` `Spring Cloud` `OpenFeign` `PostgreSQL` `Flyway` `OpenTelemetry` `MicroServices` `Docker` 
 
 ### 2. [BLOG_API](https://github.com/Mudaykirann/BLOG_API)
 
@@ -105,11 +97,7 @@ A Java and Spring AI knowledge assistant that ingests documents, retrieves conte
 
 ## GitHub Activity
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Mudaykirann&theme=react-dark&hide_border=true&area=true"
-    height="260"
-  />
+<a align="center" href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Mudaykirann&theme=dark" alt="GitHub Streak" /></a>
   
 ## Currently Exploring
 
